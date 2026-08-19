@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local screenshot library (uploaded images + db.json)
+/data
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
